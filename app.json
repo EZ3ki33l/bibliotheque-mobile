@@ -26,6 +26,12 @@
     "plugins": [
       "expo-secure-store",
       "expo-web-browser"
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "8d2ea460-ab0a-4082-be3b-dde9f4467dbc"
+      }
+    },
+    "owner": "ez3ki33l"
   }
 }
